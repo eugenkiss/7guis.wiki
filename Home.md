@@ -21,37 +21,37 @@ Möglichst small set of möglichst simple tasks that nonetheless reflect möglic
 ### Temperature Converter
 **Challenges**: Bidirectional dataflow,...
 
-![text](images/tempconv.png)
+[[images/tempconv.png]]
 
 
 ### Book Flight
 **Challenges**: Constraints,...
 
-![text](images/bookflight.png)
+[[images/bookflight.png]]
 
 
 ### Timer
 **Challenges**: Concurrency,...
 
-![text](images/timer.png)
+[[images/timer.png]]
 
 
 ### CRUD
 **Challenges**: MVC,...
 
-![text](images/crud.png)
+[[images/crud.png]]
 
 
 ### Circle Draw
 **Challenges**: Undo/Redo,...
 
-![text](images/circledraw.png)
+[[images/circledraw.png]]
 
 
 ### Cells
 **Challenges**: Change propagation, customization, bigger...
 
-![text](images/cells.png)
+[[images/cells.png]]
 
 
 
