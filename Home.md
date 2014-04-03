@@ -6,6 +6,11 @@ There are countless GUI toolkits in different languages with diverse approaches 
 
 One might ask why such a project is useful. First, GUI programming is in fact not an easy task. The code behind GUI programs tends to become messy fast. Identifying better approaches to GUI programming could lead to the propagation of (new) useful GUI programming concepts that might make the life of programmers easier. Second, alternative approaches to GUI programming and programming in general gained in popularity. It would be interesting to see what advantages and disadvantages these alternatives have in contrast to the traditional OOP & MVC GUI development approach. Third, as mentioned above there was no (quasi) standardised set of tasks which represent typical GUI programming challenges. 7GUIs attempts to fill this void. Fourth, the aspect of programming language usability from an analytical perspective (i.e. not in terms of controlled experiments) is an interesting research area in itself. 7GUIs attempts to contribute in this area.
 
+[The Seven Tasks](#the-seven-tasks)  
+[Implementations](#implementations)  
+[Dimensions of Evaluation](#dimensions-of-evaluation)  
+[Analyses](#analyses)  
+[Related Links](#related-links)
 
 ## The Seven Tasks
 
