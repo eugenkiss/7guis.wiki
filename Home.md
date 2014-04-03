@@ -5,3 +5,57 @@
 There are countless GUI toolkits in different languages with diverse approaches to GUI development yet diligent comparisons between these approaches are rare. 7GUIs is an attempt to provide a common basis for these comparisons. Whereas in a traditional benchmark competing implementations are primarily compared in terms of their runtime and memory requirements, 7GUIs can be understood as a kind of benchmark where the competing implementations are compared in terms of the underlying source code behind the resulting GUI programs (and **not** the GUI programs themselves). To that end, 7GUIs also provides a recommended set of evaluation dimensions whereby comparisons can be made more uniform.
 
 One might ask why such a project is useful. First, GUI programming is in fact not an easy task. The code behind GUI programs tends to become messy fast. Identifying better approaches to GUI programming could lead to the propagation of (new) useful GUI programming concepts that might make the life of programmers easier. Second, alternative approaches to GUI programming and programming in general gained in popularity. It would be interesting to see what advantages and disadvantages these alternatives have in contrast to the traditional OOP & MVC GUI development approach. Third, as mentioned above there was no (quasi) standardised set of tasks which represent typical GUI programming challenges. 7GUIs attempts to fill this void. Fourth, the aspect of programming language usability from an analytical perspective (i.e. not in terms of controlled experiments) is an interesting research area in itself. 7GUIs attempts to contribute in this area.
+
+
+## The Seven Tasks
+
+Möglichst small set of möglichst simple tasks that nonetheless reflect möglichst viele of the fundamental (i.e. typical and representative) challenges in GUI programming. Möglichst existing examples.
+
+### Counter
+
+**Challenges**:
+
+### Temperature Converter
+
+**Challenges**: Bidirectional dataflow,...
+
+### Book Flight
+
+**Challenges**: Constraints,...
+
+### Timer
+
+**Challenges**: Concurrency,...
+
+### CRUD
+
+**Challenges**: MVC,...
+
+### Circle Draw
+
+**Challenges**: Undo/Redo,...
+
+### Cells
+
+**Challenges**: Change propagation, customization,...
+
+
+## Implementations
+
+The 7GUIs repository already contains several implementations, for example in xxx. You can make a pull request to add implementations to the 7GUIs repository or simply add a link right here on this page to the repository of your 7GUIs implementation.
+
+
+## Dimensions of Evaluation
+
+
+## Analyses
+
+Having various implementations is good but without analyses of the different approaches it is very hard to identify the pros and cons. If you happened to write an blog post, an article, a video etc. analysing/comparing the benefits or problems of one or more 7GUIs implementation then please add your link to the following list.
+
+
+## Related Links
+
+General analyses on GUI programming. Like benefits of paradigm, toolkit, IDE? New innovative approaches to GUI programming like FRP? Other GUI programming usability benchmarks?
+
+* TodoMVC
+* Rosettacode GUI tasks (but more specifics rather than fundamental challenges)
