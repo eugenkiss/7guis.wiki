@@ -79,3 +79,4 @@ General analyses on GUI programming. Like benefits of paradigm, toolkit, IDE? Ne
 
 * TodoMVC
 * Rosettacode GUI tasks (but more specifics rather than fundamental challenges)
+* Complex layout shootout
