@@ -13,25 +13,25 @@ Möglichst small set of möglichst simple tasks that nonetheless reflect möglic
 
 
 ### Counter
-**Challenges**:
+**Challenges**: basics, scaffolding
 
 [[images/counter.png]]
 
 
 ### Temperature Converter
-**Challenges**: Bidirectional dataflow,...
+**Challenges**: bidirectional dataflow
 
 [[images/tempconv.png]]
 
 
 ### Book Flight
-**Challenges**: Constraints,...
+**Challenges**: constraints
 
 [[images/bookflight.png]]
 
 
 ### Timer
-**Challenges**: Concurrency,...
+**Challenges**: concurrency,...
 
 [[images/timer.png]]
 
@@ -43,13 +43,13 @@ Möglichst small set of möglichst simple tasks that nonetheless reflect möglic
 
 
 ### Circle Draw
-**Challenges**: Undo/Redo,...
+**Challenges**: undo/redo,...
 
 [[images/circledraw.png]]
 
 
 ### Cells
-**Challenges**: Change propagation, customization, bigger...
+**Challenges**: change propagation, customization, bigger...
 
 [[images/cells.png]]
 
