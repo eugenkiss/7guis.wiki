@@ -15,6 +15,7 @@ One might wonder why such a project is useful. First, GUI programming is in fact
 ## The Seven Tasks
 
 Möglichst small set of möglichst simple/self-contained tasks that nonetheless reflect möglichst viele of the fundamental (i.e. typical and representative) challenges in GUI programming. Möglichst existing examples. Actually not limited to traditional GUI toolkits but also web-based.
+(Why is no task for really complex layout - CRUD is somewhat more demanding but in essence GUI Builder)
 
 
 ### Counter
