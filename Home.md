@@ -9,35 +9,50 @@ One might ask why such a project is useful. First, GUI programming is in fact no
 
 ## The Seven Tasks
 
-Möglichst small set of möglichst simple tasks that nonetheless reflect möglichst viele of the fundamental (i.e. typical and representative) challenges in GUI programming. Möglichst existing examples.
+Möglichst small set of möglichst simple tasks that nonetheless reflect möglichst viele of the fundamental (i.e. typical and representative) challenges in GUI programming. Möglichst existing examples. Actually not limited to traditional GUI toolkits but also web-based.
+
 
 ### Counter
-
 **Challenges**:
 
-### Temperature Converter
+![text](images/counter.png)
 
+
+### Temperature Converter
 **Challenges**: Bidirectional dataflow,...
 
-### Book Flight
+![text](images/tempconv.png)
 
+
+### Book Flight
 **Challenges**: Constraints,...
 
-### Timer
+![text](images/bookflight.png)
 
+
+### Timer
 **Challenges**: Concurrency,...
 
-### CRUD
+![text](images/timer.png)
 
+
+### CRUD
 **Challenges**: MVC,...
 
-### Circle Draw
+![text](images/crud.png)
 
+
+### Circle Draw
 **Challenges**: Undo/Redo,...
 
-### Cells
+![text](images/circledraw.png)
 
-**Challenges**: Change propagation, customization,...
+
+### Cells
+**Challenges**: Change propagation, customization, bigger...
+
+![text](images/cells.png)
+
 
 
 ## Implementations
