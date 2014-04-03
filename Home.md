@@ -15,7 +15,7 @@ Möglichst small set of möglichst simple tasks that nonetheless reflect möglic
 ### Counter
 **Challenges**:
 
-![text](https://raw.githubusercontent.com/wiki/eugenkiss/guis/images/counter.png)
+[[images/counter.png]]
 
 
 ### Temperature Converter
