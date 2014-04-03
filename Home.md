@@ -42,7 +42,7 @@ Möglichst small set of möglichst simple/self-contained tasks that nonetheless 
 
 
 ### CRUD
-**Challenges**: MVC,...
+**Challenges**: separation of domain and presentation logic, non-trivial layout...
 
 [[images/crud.png]]
 
