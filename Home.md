@@ -55,28 +55,39 @@ Flight Booker is directly inspired by the [Flight Booking Java example in Sodium
 
 
 ### Timer
-**Challenges**: concurrency,...
+**Challenges**: working with concurrency, working with competing user/signal interactions, keeping the application responsive
 
 [[images/timer.png]]
 
+Timer is directly inspired by the timer example in the paper [Crossing State Lines: Adapting Object-Oriented Frameworks to Functional Reactive Languages](http://cs.brown.edu/~sk/Publications/Papers/Published/ick-adapt-oo-fwk-frp/paper.pdf).
+
 
 ### CRUD
-**Challenges**: separation of domain and presentation logic, non-trivial layout...
+**Challenges**: separating the domain and presentation logic, building a non-trivial layout
 
 [[images/crud.png]]
 
+CRUD (**C**reate, **R**ead, **U**pdate and **D**elete) represents a typical graphical business application which arguably constitutes the lion share of all GUI applications ever written. The primary challenge is the separation of domain and presentation logic in the source code. Traditionally, some form of MVC pattern is used to achieve the separation of domain and presentation logic. A good solution will have a good separation between the domain and presentation logic without much overhead (e.g. in the form of toolkit specific concepts or language/paradigm concepts) and a natural representation of the layout (layout builders are allowed, of course, but would increase the overhead).
+
+CRUD is directly inspired by the crud example in the blog post [FRP - Three principles for GUI elements with bidirectional data flow](http://apfelmus.nfshost.com/blog/2012/03/29-frp-three-principles-bidirectional-gui.html).
+
 
 ### Circle Draw
-**Challenges**: undo/redo, dialog control...
+**Challenges**: implementing undo/redo functionality, custom drawing, implementing dialog control (i.e. keeping the context between successive GUI operations)
 
 [[images/circledraw.png]]
 
 
 ### Cells
-**Challenges**: change propagation, customization, bigger...
+**Challenges**: implementing change propagation, customizing a widget, implementing a bigger and more authentic/involved GUI application
 
 [[images/cells.png]]
 
+The task is to create a simple but usable spreadsheet application.
+
+Admittedly, there is a substantial part that is not necessarily very GUI-related but that is just the nature of a more authentic/involved challenge.
+
+Cells is directly inspired by the SCells example in the blog post [SCells spreadsheet from the book “Programming in Scala”](https://www.artima.com/pins1ed/the-scells-spreadsheet.html). Please refer to the book (or the implementations in this repository) for more details especially with respect to the not directly GUI-related concerns like parsing and evaluating formulas.
 
 
 ## Implementations
