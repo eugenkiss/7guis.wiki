@@ -91,7 +91,7 @@ Circle Drawer's goal is, among other things, to test how good the common challen
 
 
 ### Cells
-**Challenges**: implementing change propagation, customizing a widget, implementing a bigger and more authentic/involved GUI application
+**Challenges**: implementing change propagation, customizing a widget, implementing a more authentic/involved GUI application
 
 [[images/cells.png]]
 
