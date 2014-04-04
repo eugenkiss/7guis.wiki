@@ -95,9 +95,9 @@ Circle Draw's goal is, among other things, to test how good the common challenge
 
 [[images/cells.png]]
 
-The task is to create a simple but usable spreadsheet application.
+The task is to create a simple but usable spreadsheet application. TODO
 
-Admittedly, there is a substantial part that is not necessarily very GUI-related but that is just the nature of a more authentic/involved challenge.
+Admittedly, there is a substantial part that is not necessarily very GUI-related but that is just the nature of a more authentic/involved challenge. TODO
 
 Cells is directly inspired by the [SCells spreadsheet example from the book “Programming in Scala”](https://www.artima.com/pins1ed/the-scells-spreadsheet.html). Please refer to the book (or the implementations in this repository) for more details especially with respect to the not directly GUI-related concerns like parsing and evaluating formulas and the precise syntax and semantics of the spreadsheet language.
 
