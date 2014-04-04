@@ -35,7 +35,7 @@ Counter serves as a gentle introduction to the basics of the language, paradigm 
 
 [[images/tempconv.png]]
 
-The task is to build a frame containing two textfields *T<sub>C</sub>* and *T<sub>F</sub>* representing the temperature in Celsius and Fahrenheit, respectively. Initially, both *T<sub>C</sub>* and *T<sub>F</sub>* are empty. When the user enters a numerical value into *T<sub>C</sub>* the respective value in *T<sub>F</sub>* is automatically updated and vice versa. When the user enters a non-numerical string into *T<sub>C</sub>* the value in *T<sub>F</sub>* is *not* updated and vice versa. The formula for converting a temperature *C* in Celsius into a temperature *F* in Fahrenheit is `C = (F - 32) * (5/9)` and the dual direction is `F = C * (9/5) + 32`.
+The task is to build a frame containing two textfields *T<sub>C</sub>* and *T<sub>F</sub>* representing the temperature in Celsius and Fahrenheit, respectively. Initially, both *T<sub>C</sub>* and *T<sub>F</sub>* are empty. When the user enters a numerical value into *T<sub>C</sub>* the corresponding value in *T<sub>F</sub>* is automatically updated and vice versa. When the user enters a non-numerical string into *T<sub>C</sub>* the value in *T<sub>F</sub>* is *not* updated and vice versa. The formula for converting a temperature *C* in Celsius into a temperature *F* in Fahrenheit is `C = (F - 32) * (5/9)` and the dual direction is `F = C * (9/5) + 32`.
 
 Temperature Converter increases the complexity of Counter by having a bidirectional dataflow between the Celsius and Fahrenheit value and needing to check the user input for validity. A good solution will make the bidirectional dependency very clear with minimal boilerplate code for the event-based connection of the two textfields.
 
@@ -58,6 +58,10 @@ Flight Booker is directly inspired by the [Flight Booking Java example in Sodium
 **Challenges**: working with concurrency, working with competing user/signal interactions, keeping the application responsive
 
 [[images/timer.png]]
+
+The task is to build a frame containing a gauge *G* for the elapsed time *e*, a label which shows the elapsed time as a numerical value, a slider *S* by which the duration *d* of the timer can be adjusted while the timer is running and a reset button *R*. Adjusting *S* must immediately reflect on *d* and not only when *S* is released. It follows that while moving *S* the filled amount of *G* will (usually) change immediately. When *e ≥ d* then the timer stops (and *G* will be full). If, thereafter, *d* is increased such that *d > e* will be true then the timer restarts to tick until *e ≥ d* is true again. Clickiing *R* will reset *e* to zero.
+
+Timer deals with concurrency in the sense that a timer process that updates the elapsed time runs concurrently to the user's interactions with the GUI application. This also means that the solution to competing user and signal interactions is tested. The fact that slider adjustments must be reflected immediately moreover tests the responsiveness of the solution.
 
 Timer is directly inspired by the timer example in the paper [Crossing State Lines: Adapting Object-Oriented Frameworks to Functional Reactive Languages](http://cs.brown.edu/~sk/Publications/Papers/Published/ick-adapt-oo-fwk-frp/paper.pdf).
 
