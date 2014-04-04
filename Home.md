@@ -67,7 +67,7 @@ Timer is directly inspired by the timer example in the paper [Crossing State Lin
 
 [[images/crud.png]]
 
-CRUD (**C**reate, **R**ead, **U**pdate and **D**elete) represents a typical graphical business application which arguably constitutes the lion share of all GUI applications ever written. The primary challenge is the separation of domain and presentation logic in the source code. Traditionally, some form of MVC pattern is used to achieve the separation of domain and presentation logic. A good solution will have a good separation between the domain and presentation logic without much overhead (e.g. in the form of toolkit specific concepts or language/paradigm concepts) and a natural representation of the layout (layout builders are allowed, of course, but would increase the overhead).
+CRUD (Create, Read, Update and Delete) represents a typical graphical business application which arguably constitutes the lion share of all GUI applications ever written. The primary challenge is the separation of domain and presentation logic in the source code. Traditionally, some form of MVC pattern is used to achieve the separation of domain and presentation logic. A good solution will have a good separation between the domain and presentation logic without much overhead (e.g. in the form of toolkit specific concepts or language/paradigm concepts) and a natural representation of the layout (layout builders are allowed, of course, but would increase the overhead).
 
 CRUD is directly inspired by the crud example in the blog post [FRP - Three principles for GUI elements with bidirectional data flow](http://apfelmus.nfshost.com/blog/2012/03/29-frp-three-principles-bidirectional-gui.html).
 
