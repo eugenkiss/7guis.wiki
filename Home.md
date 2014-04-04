@@ -112,7 +112,7 @@ The 7GUIs repository already contains several implementations, for example in [J
 
 ## Analyses
 
-Having various implementations is good but without analyses of the different approaches it is very hard to identify the pros and cons. If you happened to write an blog post, an article, a video, a short overview etc. analysing/comparing the benefits or problems of one or more 7GUIs implementations then please add your link to the following list.
+Having various implementations is good but without analyses of the different approaches it is very hard to identify the pros and cons. If you happened to create a blog post, an article, a video, a short overview etc. analysing/comparing the benefits or problems of one or more 7GUIs implementations then please add your link to the following list.
 
 
 ## Related Links
