@@ -15,7 +15,7 @@ One might wonder why such a project is useful. First, GUI programming is in fact
 
 ## The Seven Tasks
 
-To provide a useful basis the tasks were selected by the following requirements. The task set should be as small as possible yet reflect as many fundamental (or typical or representative) challenges in GUI programming. Each task should be as simple and self-contained as possible yet not be too artificial. Preferably, a task should be based on existing examples as that gives the task more justification to be useful and there already will be one reference for comparison.
+To provide a useful basis the tasks were selected by the following requirements. The task set should be as small as possible yet reflect as many fundamental (or typical or representative) challenges in GUI programming. Each task should be as simple and self-contained as possible yet not too artificial. Preferably, a task should be based on existing examples as that gives the task more justification to be useful and there already will be one reference for comparison.
 
 Below, a description of each task highlighted with the challenges it reflects and a screenshot of the resulting GUI application in Java/Swing is given.
 
