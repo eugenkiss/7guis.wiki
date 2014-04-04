@@ -117,8 +117,6 @@ Having various implementations is good but without analyses of the different app
 
 ## Related Links
 
-General analyses on GUI programming. Like benefits of paradigm, toolkit, IDE? New innovative approaches to GUI programming like FRP? Other GUI programming usability benchmarks?
-
-* TodoMVC
-* Rosettacode GUI tasks (but more specifics rather than fundamental challenges)
+* [TodoMVC](http://todomvc.com/) is similar in spirit to 7GUIs in the sense that a task is compared between different application frameworks (in different languages and paradigms) mostly in terms of the clarity of the source code behind the resulting application but also in terms of the performance. The difference to 7GUIs is that the focus of the TodoMVC task lies on web-based (single-page and/or MV*) application frameworks whereas the 7GUIs tasks focuse more on traditional GUI challenges which are still present in web-based GUIs nonetheless. 
+* [Rosettacode's GUI category](http://rosettacode.org/wiki/Category:GUI). Rosettacode is a general programming chrestomathy site with a category for GUI tasks. However, these tasks focus mainly on very specifics of a toolkit and not on fundamental GUI programming challenges.
 * Complex layout shootout
