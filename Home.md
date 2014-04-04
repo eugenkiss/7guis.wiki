@@ -102,12 +102,12 @@ Admittedly, there is a substantial part that is not necessarily very GUI-related
 Cells is directly inspired by the [SCells spreadsheet example from the book “Programming in Scala”](https://www.artima.com/pins1ed/the-scells-spreadsheet.html). Please refer to the book (or the implementations in this repository) for more details especially with respect to the not directly GUI-related concerns like parsing and evaluating formulas and the precise syntax and semantics of the spreadsheet language.
 
 
+## Dimensions of Evaluation
+
+
 ## Implementations
 
 The 7GUIs repository already contains several implementations, for example in [Java7/Swing](https://github.com/eugenkiss/guis/tree/master/Java7-Swing/src/javaguis) and [Clojure/Seesaw](https://github.com/eugenkiss/guis/tree/master/Clojure-Seesaw/src/cljguis). You can make a pull request to add implementations to the 7GUIs repository or simply add a link in the following list to the repository of your 7GUIs implementation.
-
-
-## Dimensions of Evaluation
 
 
 ## Analyses
