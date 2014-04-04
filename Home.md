@@ -2,7 +2,7 @@
 
 7GUIs is a project concerned with the comparison of programs for a set of seven GUI related programming tasks that represent fundamental challenges in GUI programming.
 
-There are countless GUI toolkits in different languages with diverse approaches to GUI development yet diligent comparisons between these approaches are rare. 7GUIs is an attempt to provide a common basis for these comparisons. Whereas in a traditional benchmark competing implementations are primarily compared in terms of their runtime and memory requirements, 7GUIs can be understood as a kind of benchmark where the competing implementations are compared in terms of the *usability of the underlying source code* behind the resulting GUI programs (and **not** the GUIs themselves). To that end, 7GUIs also provides a recommended set of evaluation dimensions whereby comparisons can be made more uniform.
+There are countless GUI toolkits in different languages with diverse approaches to GUI development yet diligent comparisons between these approaches are rare. 7GUIs is an attempt to provide a common basis for these comparisons. Whereas in a traditional benchmark competing implementations are primarily compared in terms of their runtime and memory requirements, 7GUIs can be understood as a kind of benchmark where the competing implementations are compared in terms of the *usability of the underlying source code* behind the resulting GUI programs (and **not** the GUI applications themselves). To that end, 7GUIs also provides a recommended set of evaluation dimensions whereby comparisons can be made more uniform.
 
 One might wonder why such a project is useful. First, GUI programming is in fact not an easy task. The code behind GUI programs tends to become messy fast. Identifying better approaches to GUI programming could lead to the propagation of (new) useful GUI programming concepts that might make the life of programmers easier. Second, alternative approaches to GUI programming and programming in general gained in popularity. It would be interesting to see what advantages and disadvantages these alternatives have in contrast to the traditional OOP & MVC GUI development approach in practical terms. Third, as mentioned above there was no (quasi) standardized set of tasks which represent typical GUI programming challenges. Fourth, the aspect of programming language usability from an analytical perspective (i.e. not in terms of controlled experiments) is an interesting research area in itself.
 
@@ -12,10 +12,16 @@ One might wonder why such a project is useful. First, GUI programming is in fact
 [Analyses](#analyses)  
 [Related Links](#related-links)
 
+
 ## The Seven Tasks
 
-Möglichst small set of möglichst simple/self-contained tasks that nonetheless reflect möglichst viele of the fundamental (i.e. typical and representative) challenges in GUI programming. Möglichst existing examples. Actually not limited to traditional GUI toolkits but also web-based.
-(Why is no task for really complex layout - CRUD is somewhat more demanding but in essence GUI Builder)
+To provide a useful basis the tasks were selected by the following requirements: 
+
+* The task set should be as small as possible yet reflect as many fundamental (or typical or representative) challenges in GUI programming. 
+* Each task should be as simple and self-contained as possible yet not be too artificial. 
+* Preferably, a task should be based on existing examples as that gives the task more justification to be useful and there already will be one reference for comparison.
+
+Below, a description of each task highlighted with the challenges it reflects and a screenshot of the resulting GUI application in Java/Swing is given.
 
 
 ### Counter
