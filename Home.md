@@ -21,10 +21,13 @@ Below, a description of each task highlighted with the challenges it reflects an
 
 
 ### Counter
-**Challenges**: basics, scaffolding
+**Challenges**: understanding the basic ideas of a language/toolkit and the essential scaffolding
 
 [[images/counter.png]]
 
+The task is to build a frame containing a label or read-only textfield *A* and a button *B*. Initially, the value in *A* is “0” and each click of *B* increases the value in *A* by one.
+
+Counter serves as a gentle introduction to the basics of the language, paradigm and toolkit for one of the simplest GUI applications. Thus, by comparing Counter implementations one can clearly see what basic scaffolding is needed and how the very basic features work together to build a GUI application.
 
 ### Temperature Converter
 **Challenges**: bidirectional dataflow
