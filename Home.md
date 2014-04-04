@@ -104,7 +104,7 @@ Cells is directly inspired by the SCells example in the blog post [SCells spread
 
 ## Implementations
 
-The 7GUIs repository already contains several implementations, for example in xxx. You can make a pull request to add implementations to the 7GUIs repository or simply add a link right here on this page to the repository of your 7GUIs implementation.
+The 7GUIs repository already contains several implementations, for example in [Java7/Swing](https://github.com/eugenkiss/guis/tree/master/Java7-Swing/src/javaguis) and [Clojure/Seesaw](https://github.com/eugenkiss/guis/tree/master/Clojure-Seesaw/src/cljguis). You can make a pull request to add implementations to the 7GUIs repository or simply add a link in the following list to the repository of your 7GUIs implementation.
 
 
 ## Dimensions of Evaluation
@@ -112,7 +112,7 @@ The 7GUIs repository already contains several implementations, for example in xx
 
 ## Analyses
 
-Having various implementations is good but without analyses of the different approaches it is very hard to identify the pros and cons. If you happened to write an blog post, an article, a video etc. analysing/comparing the benefits or problems of one or more 7GUIs implementation then please add your link to the following list.
+Having various implementations is good but without analyses of the different approaches it is very hard to identify the pros and cons. If you happened to write an blog post, an article, a video, a short overview etc. analysing/comparing the benefits or problems of one or more 7GUIs implementations then please add your link to the following list.
 
 
 ## Related Links
