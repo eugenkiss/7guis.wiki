@@ -77,6 +77,7 @@ CRUD is directly inspired by the crud example in the blog post [FRP - Three prin
 
 [[images/circledraw.png]]
 
+TODO link to karagaksisksias
 
 ### Cells
 **Challenges**: implementing change propagation, customizing a widget, implementing a bigger and more authentic/involved GUI application
