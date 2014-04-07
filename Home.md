@@ -95,7 +95,7 @@ Circle Drawer's goal is, among other things, to test how good the common challen
 
 [[images/cells.png]]
 
-The task is to create a simple but usable spreadsheet application. TODO
+The task is to create a simple but usable spreadsheet application. The spreadsheet should be scrollable. The rows should be numbered from 0 to 99 and the columns from A to Z. Double-clicking a cell *C* lets the user change *C*'s formula. After having finished editing the formula is parsed and evaluated. In addition, all cells which depend on *C* must be reevaluated. This process repeats until there are no more changes in the values of any cell (change propagation). Note that one should not just recompute the value of every cell but  really only of those cells that depend on another cell's changed value. An already provided spreadsheet widget should not be used. Instead, another similar widget (like JTable in Swing) should be customized to become a reusable spreadsheet widget.
 
 Admittedly, there is a substantial part that is not necessarily very GUI-related but that is just the nature of a more authentic/involved challenge. TODO
 
