@@ -1,4 +1,5 @@
-# 7GUIs — A Notational Usability Benchmark for GUI Programs
+# 7GUIs
+## A Notational Usability Benchmark for GUI Programs
 
 7GUIs is a project concerned with the comparison of programs for a set of seven GUI related programming tasks that represent fundamental challenges in GUI programming.
 
