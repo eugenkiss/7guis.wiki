@@ -9,7 +9,7 @@ One might wonder why such a project is useful. First, GUI programming is in fact
 
 [The Seven Tasks](#the-seven-tasks)  
 　[Counter](#counter)  
-　[Temperatur Converter](#temperature-converter)  
+　[Temperature Converter](#temperature-converter)  
 　[Flight Booker](#flight-booker)  
 　[Timer](#timer)  
 　[CRUD](#crud)  
