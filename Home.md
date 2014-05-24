@@ -112,7 +112,9 @@ Cells is directly inspired by the [SCells spreadsheet example from the book “P
 
 ## Dimensions of Evaluation
 
-The following dimensions of evaluation are a subset of the dimensions from the [Cognitive Dimensions of Notations (CDs) framework](http://www.cl.cam.ac.uk/~afb21/CognitiveDimensions/) which is “an approach to analysing the usability of information artefacts”. CDs has been used in [a][CD1] [variety][CD2] [of][CD3] [papers][CD4] to analytically investigate the usability of programming language features or an API.
+The following dimensions of evaluation are a subset of the dimensions from the [Cognitive Dimensions of Notations (CDs) framework](http://www.cl.cam.ac.uk/~afb21/CognitiveDimensions/) which is “an approach to analysing the usability of information artefacts”. CDs has been used in [a][CD1] [variety][CD2] [of][CD3] [papers][CD4] to analytically investigate the usability of programming language features or an API. Often, CDs is only applied insofar as it makes sense for a particular information artifact. That is, some of the 14 dimensions are left out and some new are added possibly. In this way, CDs can be taken as a basis for the evaluation of different solutions to the 7GUIs benchmark. The following dimensions are thus a recommended subset of CDs which turned out to work well for the [analysis of two different approaches](TODO) to 7GUIs.
+
+<sup>Again, the list of dimensions is *only* a recommendation to make it easier to get started with an analysis between different approaches to 7GUIs. Of course, you are free to use your own criteria as you see fit.</sup>
 
   [CD1]: http://www.ppig.org/papers/15th-clarke.pdf
   [CD2]: http://homepage.ntlworld.com/greenery/workStuff/Papers/AVI2000.PDF
