@@ -112,10 +112,19 @@ Cells is directly inspired by the [SCells spreadsheet example from the book “P
 
 ## Dimensions of Evaluation
 
+The following dimensions of evaluation are a subset of the dimensions from the [Cognitive Dimensions of Notations (CDs) framework](http://www.cl.cam.ac.uk/~afb21/CognitiveDimensions/) which is “an approach to analysing the usability of information artefacts”. CDs has been used in [a][CD1] [variety][CD2] [of][CD3] [papers][CD4] to analytically investigate the usability of programming language features or an API.
+
+  [CD1]: http://www.ppig.org/papers/15th-clarke.pdf
+  [CD2]: http://homepage.ntlworld.com/greenery/workStuff/Papers/AVI2000.PDF
+  [CD3]: http://www.ppig.org/papers/12th-kutar.pdf
+  [CD4]: http://ecs.victoria.ac.nz/foswiki/pub/Events/PLATEAU/Program/plateau2011-sadowski.pdf
+
 
 ## Implementations
 
-The 7GUIs repository already contains several implementations, for example in [Java7/Swing](https://github.com/eugenkiss/guis/tree/master/Java7-Swing/src/javaguis) and [Clojure/Seesaw](https://github.com/eugenkiss/guis/tree/master/Clojure-Seesaw/src/cljguis). You can make a pull request to add implementations to the 7GUIs repository or simply add a link in the following list to the repository of your 7GUIs implementation.
+The 7GUIs repository already contains several implementations, for example in [Java7/Swing](https://github.com/eugenkiss/guis/tree/master/Java7-Swing/src/javaguis), [Clojure/Seesaw](https://github.com/eugenkiss/guis/tree/master/Clojure-Seesaw/src/cljguis), [Java8/JavaFX](https://github.com/eugenkiss/7guis/tree/master/Java8-JavaFX/src/sevenguis) and [Scala/ScalaFX|Scala.Rx](https://github.com/eugenkiss/7guis/tree/master/Scala-ScalaFX/src/main/scala/sevenguis). You can make a pull request to add implementations to the 7GUIs repository or simply add a link in the following list to the repository of your 7GUIs implementation.
+
+- [Kotlin/KotlinFX](https://github.com/eugenkiss/kotlinfx/tree/master/kotlinfx-demos/src/main/kotlin/sevenguis)
 
 
 ## Analyses
