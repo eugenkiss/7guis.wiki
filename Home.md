@@ -147,7 +147,7 @@ The following dimensions of evaluation are a subset of the dimensions from the [
 
 ## Implementations
 
-The 7GUIs repository already contains several implementations, for example in [Java7/Swing](https://github.com/eugenkiss/guis/tree/master/Java7-Swing/src/javaguis), [Clojure/Seesaw](https://github.com/eugenkiss/guis/tree/master/Clojure-Seesaw/src/cljguis), [Java8/JavaFX](https://github.com/eugenkiss/7guis/tree/master/Java8-JavaFX/src/sevenguis) and [Scala/ScalaFX|Scala.Rx](https://github.com/eugenkiss/7guis/tree/master/Scala-ScalaFX/src/main/scala/sevenguis). You can make a pull request to add implementations to the 7GUIs repository or simply add a link in the following list to the repository of your 7GUIs implementation.
+The 7GUIs repository already contains several implementations, for example in [Java7/Swing](https://github.com/eugenkiss/guis/tree/master/Java7-Swing/src/javaguis), [Clojure/Seesaw](https://github.com/eugenkiss/guis/tree/master/Clojure-Seesaw/src/cljguis), [Java8/JavaFX|ReactFX](https://github.com/eugenkiss/7guis/tree/master/Java8-JavaFX/src/sevenguis) and [Scala/ScalaFX|Scala.Rx|ReactFX](https://github.com/eugenkiss/7guis/tree/master/Scala-ScalaFX/src/main/scala/sevenguis). You can make a pull request to add implementations to the 7GUIs repository or simply add a link in the following list to the repository of your 7GUIs implementation.
 
 - [Kotlin/KotlinFX](https://github.com/eugenkiss/kotlinfx/tree/master/kotlinfx-demos/src/main/kotlin/sevenguis)
 
