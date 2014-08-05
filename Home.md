@@ -1,6 +1,6 @@
 # 7GUIs
 ### A Notational Usability Benchmark for GUI Programming
-
+<br>
 7GUIs is a project concerned with the comparison of programs for a set of seven GUI related programming tasks that represent fundamental challenges in GUI programming.
 
 There are countless GUI toolkits in different languages with diverse approaches to GUI development yet diligent comparisons between these approaches are rare. 7GUIs is an attempt to provide a common basis for these comparisons. Whereas in a traditional benchmark competing implementations are primarily compared in terms of their runtime and memory requirements, 7GUIs can be understood as a kind of benchmark where the competing implementations are compared in terms of usability aspects of the underlying source code (the notation) behind the resulting GUI applications (and **not** the GUI applications themselves). To that end, 7GUIs also provides a recommended set of evaluation dimensions whereby comparisons can be made more uniform.
@@ -150,6 +150,7 @@ The following dimensions of evaluation are a subset of the dimensions from the [
 The 7GUIs repository already contains several implementations, for example in [Java7/Swing](https://github.com/eugenkiss/guis/tree/master/Java7-Swing/src/javaguis), [Clojure/Seesaw](https://github.com/eugenkiss/guis/tree/master/Clojure-Seesaw/src/cljguis), [Java8/JavaFX|ReactFX](https://github.com/eugenkiss/7guis/tree/master/Java8-JavaFX/src/sevenguis) and [Scala/ScalaFX|Scala.Rx|ReactFX](https://github.com/eugenkiss/7guis/tree/master/Scala-ScalaFX/src/main/scala/sevenguis). You can make a pull request to add implementations to the 7GUIs repository or simply add a link in the following list to the repository of your 7GUIs implementation.
 
 - [Kotlin/KotlinFX](https://github.com/eugenkiss/kotlinfx/tree/master/kotlinfx-demos/src/main/kotlin/sevenguis)
+- [GHCi GUI toolkit](https://github.com/divipp/lensref/wiki)
 
 
 ## Analyses
