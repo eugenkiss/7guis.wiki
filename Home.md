@@ -149,8 +149,8 @@ The following dimensions of evaluation are a subset of the dimensions from the [
 
 The 7GUIs repository already contains several implementations, for example in 
 
-- [Java7/Swing](https://github.com/eugenkiss/guis/tree/master/Java7-Swing/src/javaguis)
-- [Clojure/Seesaw](https://github.com/eugenkiss/guis/tree/master/Clojure-Seesaw/src/cljguis)
+- [Java7/Swing](https://github.com/eugenkiss/7guis/tree/master/Java7-Swing/src/sevenguis)
+- [Clojure/Seesaw](https://github.com/eugenkiss/7guis/tree/master/Clojure-Seesaw/src/sevenguis)
 - [Java8/JavaFX|ReactFX](https://github.com/eugenkiss/7guis/tree/master/Java8-JavaFX/src/sevenguis)
 - [Scala/ScalaFX|Scala.Rx|ReactFX](https://github.com/eugenkiss/7guis/tree/master/Scala-ScalaFX/src/main/scala/sevenguis)
 - [Android](https://github.com/eugenkiss/7guis/tree/master/Android)
