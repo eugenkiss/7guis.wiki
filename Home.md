@@ -18,6 +18,7 @@ One might wonder why such a project is useful. First, GUI programming is in fact
 [Dimensions of Evaluation](#dimensions-of-evaluation)  
 [Implementations](#implementations)   
 [Analyses](#analyses)  
+[Additional Tasks](#additional-tasks)
 [Related Links](#related-links)
 
 
@@ -167,6 +168,11 @@ Having various implementations is good but without analyses of the different app
 
 * [Comparison of Object-Oriented and Functional Programming for GUI Development](http://www.eugenkiss.com/projects/thesis.pdf) (the thesis where the idea to 7GUIs was born)
 
+## Additional Tasks
+
+There are some concepts related to the seven concepts that give this site its name. These haven't yet been formulated as complete tasks.
+
+* [[Additional Task: Dynamic Layouts Responsive Design]]
 
 ## Related Links
 
