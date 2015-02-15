@@ -165,6 +165,8 @@ You can make a pull request to add implementations to the 7GUIs repository or si
 
 Having various implementations is good but without analyses of the different approaches it is very hard to identify the pros and cons. If you happened to create a blog post, an article, a video, a short overview etc. analysing/comparing the benefits or problems of one or more 7GUIs implementations then please add your link to the following list.
 
+* [Comparison of Object-Oriented and Functional Programming for GUI Development](http://www.eugenkiss.com/projects/thesis.pdf) (the thesis where the idea to 7GUIs was born)
+
 
 ## Related Links
 
