@@ -30,7 +30,7 @@ To provide a useful basis the tasks were selected by the following criteria. The
 
 Below, a description of each task highlighted with the challenges it reflects and a screenshot of the resulting GUI application in Java/Swing is given.
 
-To see a wonderful live version of the tasks where you can interact with them directly in your browser see [FOAM's implementation][foam].
+For a wonderful live version of the tasks where you can interact with them directly in your browser see [FOAM's implementation][foam].
 
 
 ### Counter
