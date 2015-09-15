@@ -1,3 +1,5 @@
+  [foam]: http://foam-framework.github.io/foam/foam/js/foam/demos/sevenguis/
+
 # 7GUIs
 ### A Notational Usability Benchmark for GUI Programming
 <br>
@@ -27,6 +29,8 @@ One might wonder why such a project is useful. First, GUI programming is in fact
 To provide a useful basis the tasks were selected by the following criteria. The task set should be as small as possible yet reflect as many fundamental (or typical or representative) challenges in GUI programming as possible. Each task should be as simple and self-contained as possible yet not too artificial. Preferably, a task should be based on existing examples as that gives the task more justification to be useful and there already will be at least one reference for comparison.
 
 Below, a description of each task highlighted with the challenges it reflects and a screenshot of the resulting GUI application in Java/Swing is given.
+
+To see a wonderful live version of the tasks where you can interact with them directly in your browser see [FOAM's implementation][foam].
 
 
 ### Counter
@@ -160,7 +164,7 @@ You can make a pull request to add implementations to the 7GUIs repository or si
 
 - [Kotlin/KotlinFX](https://github.com/eugenkiss/kotlinfx/tree/master/kotlinfx-demos/src/main/kotlin/sevenguis)
 - [GHCi GUI toolkit](https://github.com/divipp/lensref/wiki)
-- [FOAM Framework](http://foam-framework.github.io/foam/foam/js/foam/demos/sevenguis/)
+- [FOAM Framework][foam]
 
 
 ## Analyses
