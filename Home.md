@@ -163,6 +163,7 @@ The 7GUIs repository already contains several implementations, for example in
 You can make a pull request to add implementations to the 7GUIs repository or simply add a link in the following list to the repository of your 7GUIs implementation.
 
 - [Kotlin/KotlinFX](https://github.com/eugenkiss/kotlinfx/tree/master/kotlinfx-demos/src/main/kotlin/sevenguis)
+- [Kotlin/TornadoFX](https://github.com/KarlFish/7guis-tornadofx)
 - [GHCi GUI toolkit](https://github.com/divipp/lensref/wiki)
 - [FOAM Framework][foam]
 - [7GUIs in reflex-dom](https://github.com/themoritz/7guis-reflex)
