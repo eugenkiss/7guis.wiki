@@ -159,6 +159,7 @@ The 7GUIs repository already contains several implementations, for example in
 - [Java8/JavaFX|ReactFX](https://github.com/eugenkiss/7guis/tree/master/Java8-JavaFX/src/sevenguis)
 - [Scala/ScalaFX|Scala.Rx|ReactFX](https://github.com/eugenkiss/7guis/tree/master/Scala-ScalaFX/src/main/scala/sevenguis)
 - [Android](https://github.com/eugenkiss/7guis/tree/master/Android)
+- [Qt5](https://github.com/eugenkiss/7guis/tree/master/Qt5)
 
 You can make a pull request to add implementations to the 7GUIs repository or simply add a link in the following list to the repository of your 7GUIs implementation.
 
