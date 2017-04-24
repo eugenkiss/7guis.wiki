@@ -167,8 +167,8 @@ You can make a pull request to add implementations to the 7GUIs repository or si
 - [Kotlin/TornadoFX](https://github.com/KarlFish/7guis-tornadofx)
 - [GHCi GUI toolkit](https://github.com/divipp/lensref/wiki)
 - [FOAM Framework][foam]
-- [7GUIs in reflex-dom](https://github.com/themoritz/7guis-reflex)
-
+- [reflex-dom](https://github.com/themoritz/7guis-reflex)
+- [Groovy/Fenja (SodiumFRP)](https://github.com/FLUXparticle/7guis)
 
 ## Analyses
 
