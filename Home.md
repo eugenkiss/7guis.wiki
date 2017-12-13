@@ -171,6 +171,7 @@ You can make a pull request to add implementations to the 7GUIs repository or si
 - [reflex-dom](https://github.com/themoritz/7guis-reflex)
 - [Groovy/Fenja (SodiumFRP)](https://github.com/FLUXparticle/7guis)
 - [Red](https://github.com/greggirwin/7guis/tree/master/Red)
+- [Phix](https://bitbucket.org/petelomax/phix/src) - see demo/rosetta/7guis
 
 ## Analyses
 
