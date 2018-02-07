@@ -172,6 +172,9 @@ You can make a pull request to add implementations to the 7GUIs repository or si
 - [Groovy/Fenja (SodiumFRP)](https://github.com/FLUXparticle/7guis)
 - [Red](https://github.com/greggirwin/7guis/tree/master/Red)
 - [Phix](https://bitbucket.org/petelomax/phix/src) - see demo/rosetta/7guis
+- [VFP](https://github.com/jhernancanom/7GUIs_VFP)
+- [Lua language](https://github.com/jhernancanom/7GUIs_Lua)
+- [Lide famework](https://github.com/jhernancanom/7GUIs_Lide)
 
 ## Analyses
 
